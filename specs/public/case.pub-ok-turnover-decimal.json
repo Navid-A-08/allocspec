@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-ok-turnover-decimal",
+  "split": "public",
+  "language": "en",
+  "spec_text": "One-way turnover at most 0.15",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A decimal already in [0, 1] is used as a fraction.",
+  "gold": {
+    "outcome": "ok",
+    "required_issue_codes": [],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "one_way_turnover",
+          "upper": 0.15
+        }
+      ]
+    },
+    "solution": {
+      "weights": {
+        "ALDER": 0.05,
+        "CEDAR": 0.04,
+        "HAZEL": 0.03,
+        "MAPLE": 0.06,
+        "ROWAN": 0.04,
+        "WILLOW": 0.0,
+        "BRAMBLE": 0.05,
+        "GORSE": 0.04,
+        "NETTLE": 0.03,
+        "SEDGE": 0.05,
+        "THISTLE": 0.04,
+        "VETCH": 0.0,
+        "DOCK": 0.04,
+        "KELP": 0.01999999999999981,
+        "LICHEN": 0.04,
+        "PEBBLE": 0.05,
+        "FLINT": 0.04,
+        "EMBER": 0.02,
+        "IRONWOOD": 0.05,
+        "JUNIPER": 0.04,
+        "OCHRE": 0.20999999999999985,
+        "QUILL": 0.0,
+        "UMBER": 0.04,
+        "YARROW": 0.02,
+        "CASH": 0.0
+      },
+      "objective_value": 0.07451999999999999,
+      "binding_constraints": [
+        {
+          "type": "one_way_turnover",
+          "slack": 0.0
+        }
+      ]
+    }
+  }
+}

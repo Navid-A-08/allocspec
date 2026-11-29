@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-ok-rowan-between",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Hold ROWAN between 1 and 6 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A between-range with a shared implied percent unit.",
+  "gold": {
+    "outcome": "ok",
+    "required_issue_codes": [],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "box_bound",
+          "asset_id": "ROWAN",
+          "lower": 0.01,
+          "upper": 0.06
+        }
+      ]
+    },
+    "solution": {
+      "weights": {
+        "ALDER": 0.0,
+        "CEDAR": 0.0,
+        "HAZEL": 0.0,
+        "MAPLE": 0.0,
+        "ROWAN": 0.01,
+        "WILLOW": 0.0,
+        "BRAMBLE": 0.0,
+        "GORSE": 0.0,
+        "NETTLE": 0.0,
+        "SEDGE": 0.0,
+        "THISTLE": 0.0,
+        "VETCH": 0.0,
+        "DOCK": 0.0,
+        "KELP": 0.0,
+        "LICHEN": 0.0,
+        "PEBBLE": 0.0,
+        "FLINT": 0.0,
+        "EMBER": 0.0,
+        "IRONWOOD": 0.0,
+        "JUNIPER": 0.0,
+        "OCHRE": 0.99,
+        "QUILL": 0.0,
+        "UMBER": 0.0,
+        "YARROW": 0.0,
+        "CASH": 0.0
+      },
+      "objective_value": 0.09562,
+      "binding_constraints": [
+        {
+          "type": "box_bound",
+          "asset_id": "ROWAN",
+          "slack": 0.0
+        }
+      ]
+    }
+  }
+}

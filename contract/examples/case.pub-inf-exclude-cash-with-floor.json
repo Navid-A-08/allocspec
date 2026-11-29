@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inf-exclude-cash-with-floor",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Exclude CASH. Cash floor 5 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "The IR is unique: CASH is both excluded and required to be at least 5 percent.",
+  "gold": {
+    "outcome": "infeasible",
+    "required_issue_codes": [
+      "infeasible_conflicting_constraints"
+    ],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "cash_floor",
+          "lower": 0.05
+        },
+        {
+          "type": "exclusion",
+          "asset_id": "CASH"
+        }
+      ]
+    },
+    "solution": null
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "universe.schema.json",
+  "title": "AllocSpec fixture universe",
+  "description": "v1.0.0 frozen. Fictional assets and in-repo numbers only. Not market data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "universe_id", "name", "groups", "assets"],
+  "properties": {
+    "schema_version": { "$ref": "defs.schema.json#/$defs/schema_version" },
+    "universe_id": { "$ref": "defs.schema.json#/$defs/universe_id" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "description": { "type": "string", "maxLength": 500 },
+    "groups": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["group_id", "display_name"],
+        "properties": {
+          "group_id": { "$ref": "defs.schema.json#/$defs/group_id" },
+          "display_name": { "type": "string", "minLength": 1, "maxLength": 64 }
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "minItems": 2,
+      "description": "Must include exactly one asset with asset_id CASH in group cash. current_weight values must sum to 1. expected_return values must be unique.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["asset_id", "display_name", "group_id", "expected_return", "current_weight"],
+        "properties": {
+          "asset_id": { "$ref": "defs.schema.json#/$defs/asset_id" },
+          "display_name": { "type": "string", "minLength": 1, "maxLength": 64 },
+          "group_id": { "$ref": "defs.schema.json#/$defs/group_id" },
+          "expected_return": { "type": "number" },
+          "current_weight": { "$ref": "defs.schema.json#/$defs/weight" }
+        }
+      }
+    }
+  }
+}

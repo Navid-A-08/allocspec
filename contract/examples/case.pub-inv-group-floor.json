@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inv-group-floor",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Hold at least 20 percent in Arbor.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Group floors are out of v1.",
+  "gold": {
+    "outcome": "invalid",
+    "required_issue_codes": [
+      "invalid_unsupported_construct"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

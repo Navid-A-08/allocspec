@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inv-two-way-turnover",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Two-way turnover at most 10 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Only one-way turnover is in the v1 language.",
+  "gold": {
+    "outcome": "invalid",
+    "required_issue_codes": [
+      "invalid_unsupported_construct"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

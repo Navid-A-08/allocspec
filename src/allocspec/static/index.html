@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AllocSpec</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script>
+    if (new URLSearchParams(location.search).has("preview")) {
+      document.documentElement.classList.add("preview");
+    }
+  </script>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <h1 class="wordmark">AllocSpec</h1>
+      <p class="purpose">A compiler for investment-policy language.</p>
+    </header>
+
+    <div class="body-grid">
+      <div class="main-col">
+        <section class="editor" aria-label="Policy editor">
+          <label class="field-label" for="policy">Policy</label>
+          <textarea id="policy" name="policy" rows="5" spellcheck="true" autocomplete="off" placeholder="Write a policy paragraph, or choose an example."></textarea>
+          <div class="editor-bar">
+            <div id="chips" class="chips" role="list" aria-label="Example policies"></div>
+            <button type="button" id="compile" class="compile">Compile</button>
+          </div>
+        </section>
+
+        <section id="result" class="result is-empty" aria-live="polite">
+          <p class="result-hint">Compile a policy, or choose an example, to see the outcome here.</p>
+        </section>
+
+        <details id="technical" class="technical" hidden>
+          <summary>Technical output</summary>
+          <pre id="technical-json"></pre>
+        </details>
+      </div>
+
+      <aside class="universe" aria-label="Universe reference">
+        <h2 class="panel-label">Universe</h2>
+        <p id="universe-lead" class="universe-lead"></p>
+        <div id="universe-groups" class="universe-groups"></div>
+        <p id="universe-caption" class="universe-caption"></p>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <p id="disclaimer"></p>
+    </footer>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

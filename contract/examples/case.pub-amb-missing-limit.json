@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-amb-missing-limit",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Limit exposure to Loom.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A cap is requested but no number is given.",
+  "gold": {
+    "outcome": "ambiguous",
+    "required_issue_codes": [
+      "ambiguous_missing_limit"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inv-unknown-asset",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Exclude ZEPHYR.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "ZEPHYR is not an asset_id in UNIV-ALLOC-V1.",
+  "gold": {
+    "outcome": "invalid",
+    "required_issue_codes": [
+      "invalid_unknown_asset"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

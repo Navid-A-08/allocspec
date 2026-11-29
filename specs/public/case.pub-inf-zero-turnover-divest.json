@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inf-zero-turnover-divest",
+  "split": "public",
+  "language": "en",
+  "spec_text": "One-way turnover at most 0 percent. Exclude MAPLE.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "MAPLE has a positive current weight, so a zero turnover bound cannot divest it.",
+  "gold": {
+    "outcome": "infeasible",
+    "required_issue_codes": [
+      "infeasible_conflicting_constraints"
+    ],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "exclusion",
+          "asset_id": "MAPLE"
+        },
+        {
+          "type": "one_way_turnover",
+          "upper": 0.0
+        }
+      ]
+    },
+    "solution": null
+  }
+}

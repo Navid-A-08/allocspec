@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inf-maple-vs-arbor-cap",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Hold MAPLE at least 80 percent. Cap Arbor at 10 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "MAPLE is in Arbor, so a 0.80 lower bound on MAPLE cannot satisfy a 0.10 cap on Arbor. This is a unique IR with an empty feasible set, not an invalid box.",
+  "gold": {
+    "outcome": "infeasible",
+    "required_issue_codes": [
+      "infeasible_conflicting_constraints"
+    ],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "box_bound",
+          "asset_id": "MAPLE",
+          "lower": 0.8
+        },
+        {
+          "type": "group_cap",
+          "group_id": "arbor",
+          "upper": 0.1
+        }
+      ]
+    },
+    "solution": null
+  }
+}

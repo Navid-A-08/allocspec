@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-amb-bare-number",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Cap Arbor at 20.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A bare 20 has no unit. Do not guess percent.",
+  "gold": {
+    "outcome": "ambiguous",
+    "required_issue_codes": [
+      "ambiguous_bare_number"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "result.schema.json",
+  "title": "AllocSpec compile-and-solve result",
+  "description": "v1.0.0 frozen. outcome ok requires ir and solution; infeasible requires ir and a null solution; ambiguous and invalid require both ir and solution to be null.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "spec_id", "universe_id", "outcome", "issues", "ir", "solution"],
+  "properties": {
+    "schema_version": { "$ref": "defs.schema.json#/$defs/schema_version" },
+    "spec_id": { "$ref": "defs.schema.json#/$defs/spec_id" },
+    "universe_id": { "$ref": "defs.schema.json#/$defs/universe_id" },
+    "outcome": { "$ref": "defs.schema.json#/$defs/outcome" },
+    "issues": {
+      "type": "array",
+      "items": { "$ref": "defs.schema.json#/$defs/issue" }
+    },
+    "ir": {
+      "anyOf": [
+        { "$ref": "ir.schema.json" },
+        { "type": "null" }
+      ]
+    },
+    "solution": {
+      "anyOf": [
+        { "$ref": "#/$defs/solution" },
+        { "type": "null" }
+      ]
+    }
+  },
+  "$defs": {
+    "solution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["weights", "objective_value"],
+      "properties": {
+        "weights": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "$ref": "defs.schema.json#/$defs/weight" },
+          "description": "A weight for every asset_id in the universe, including CASH."
+        },
+        "objective_value": {
+          "type": "number",
+          "description": "Expected-return value of the first-stage optimum, not the quadratic tie-break."
+        },
+        "binding_constraints": {
+          "type": "array",
+          "description": "Optional demo aid. Not part of the official score.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["type", "slack"],
+            "properties": {
+              "type": { "$ref": "defs.schema.json#/$defs/constraint_type" },
+              "asset_id": { "$ref": "defs.schema.json#/$defs/asset_id" },
+              "group_id": { "$ref": "defs.schema.json#/$defs/group_id" },
+              "slack": { "type": "number", "minimum": 0 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

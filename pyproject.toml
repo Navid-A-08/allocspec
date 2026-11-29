@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "allocspec"
+version = "1.0.0"
+description = "Compile a restricted English allocation policy into a verified constraint program."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Navid Abdollahzadeh" }]
+dependencies = [
+    "pydantic>=2.0",
+    "jsonschema>=4.0",
+    "cvxpy>=1.6",
+    "osqp>=0.6",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "fastapi>=0.115",
+    "uvicorn>=0.32",
+]
+
+[project.optional-dependencies]
+demo = ["fastapi>=0.115", "uvicorn>=0.32"]
+dev = ["pytest>=8.0", "httpx>=0.27", "fastapi>=0.115", "uvicorn>=0.32"]
+
+[project.scripts]
+allocspec = "allocspec.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+allocspec = ["static/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "hidden: reads sealed hidden gold; not collected in the default run",
+]

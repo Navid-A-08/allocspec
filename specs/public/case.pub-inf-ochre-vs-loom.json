@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inf-ochre-vs-loom",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Hold OCHRE at least 90 percent. Cap Loom at 20 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "OCHRE is in Loom, so a 0.90 floor cannot meet a 0.20 group cap.",
+  "gold": {
+    "outcome": "infeasible",
+    "required_issue_codes": [
+      "infeasible_conflicting_constraints"
+    ],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "box_bound",
+          "asset_id": "OCHRE",
+          "lower": 0.9
+        },
+        {
+          "type": "group_cap",
+          "group_id": "loom",
+          "upper": 0.2
+        }
+      ]
+    },
+    "solution": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-amb-stay-conservative",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Stay conservative.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A qualitative risk stance is not a numeric constraint.",
+  "gold": {
+    "outcome": "ambiguous",
+    "required_issue_codes": [
+      "ambiguous_missing_limit"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

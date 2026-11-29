@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-ok-name-cap-bps",
+  "split": "public",
+  "language": "en",
+  "spec_text": "No more than 800 bps in any single name except CASH. Cash floor 10 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Basis-point units convert as X / 10000.",
+  "gold": {
+    "outcome": "ok",
+    "required_issue_codes": [],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "cash_floor",
+          "lower": 0.1
+        },
+        {
+          "type": "single_name_cap",
+          "upper": 0.08,
+          "except_asset_ids": [
+            "CASH"
+          ]
+        }
+      ]
+    },
+    "solution": {
+      "weights": {
+        "ALDER": 0.08,
+        "CEDAR": 0.08,
+        "HAZEL": 0.08,
+        "MAPLE": 0.08,
+        "ROWAN": 0.0,
+        "WILLOW": 0.0,
+        "BRAMBLE": 0.08,
+        "GORSE": 0.0,
+        "NETTLE": 0.0,
+        "SEDGE": 0.08,
+        "THISTLE": 0.0,
+        "VETCH": 0.0,
+        "DOCK": 0.08,
+        "KELP": 0.0,
+        "LICHEN": 0.0,
+        "PEBBLE": 0.08,
+        "FLINT": 0.02000000000000013,
+        "EMBER": 0.0,
+        "IRONWOOD": 0.08,
+        "JUNIPER": 0.0,
+        "OCHRE": 0.08,
+        "QUILL": 0.0,
+        "UMBER": 0.08,
+        "YARROW": 0.0,
+        "CASH": 0.1
+      },
+      "objective_value": 0.07134000000000001,
+      "binding_constraints": [
+        {
+          "type": "cash_floor",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "ALDER",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "CEDAR",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "HAZEL",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "MAPLE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "BRAMBLE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "SEDGE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "DOCK",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "PEBBLE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "IRONWOOD",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "OCHRE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "UMBER",
+          "slack": 0.0
+        }
+      ]
+    }
+  }
+}

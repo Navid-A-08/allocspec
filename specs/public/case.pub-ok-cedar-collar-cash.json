@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-ok-cedar-collar-cash",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Hold CEDAR between 2 and 9 percent. Cash floor 8 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Shared percent unit on a between-range, plus cash floor.",
+  "gold": {
+    "outcome": "ok",
+    "required_issue_codes": [],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "cash_floor",
+          "lower": 0.08
+        },
+        {
+          "type": "box_bound",
+          "asset_id": "CEDAR",
+          "lower": 0.02,
+          "upper": 0.09
+        }
+      ]
+    },
+    "solution": {
+      "weights": {
+        "ALDER": 0.0,
+        "CEDAR": 0.02,
+        "HAZEL": 0.0,
+        "MAPLE": 0.0,
+        "ROWAN": 0.0,
+        "WILLOW": 0.0,
+        "BRAMBLE": 0.0,
+        "GORSE": 0.0,
+        "NETTLE": 0.0,
+        "SEDGE": 0.0,
+        "THISTLE": 0.0,
+        "VETCH": 0.0,
+        "DOCK": 0.0,
+        "KELP": 0.0,
+        "LICHEN": 0.0,
+        "PEBBLE": 0.0,
+        "FLINT": 0.0,
+        "EMBER": 0.0,
+        "IRONWOOD": 0.0,
+        "JUNIPER": 0.0,
+        "OCHRE": 0.9,
+        "QUILL": 0.0,
+        "UMBER": 0.0,
+        "YARROW": 0.0,
+        "CASH": 0.08
+      },
+      "objective_value": 0.08788,
+      "binding_constraints": [
+        {
+          "type": "cash_floor",
+          "slack": 0.0
+        },
+        {
+          "type": "box_bound",
+          "asset_id": "CEDAR",
+          "slack": 0.0
+        }
+      ]
+    }
+  }
+}

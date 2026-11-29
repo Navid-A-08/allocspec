@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inv-round-trip",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Round-trip turnover at most 5 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Round-trip turnover is outside the v1 language.",
+  "gold": {
+    "outcome": "invalid",
+    "required_issue_codes": [
+      "invalid_unsupported_construct"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

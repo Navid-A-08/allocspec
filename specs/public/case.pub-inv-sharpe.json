@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inv-sharpe",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Maximize the Sharpe ratio.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Custom objectives are outside the v1 subset.",
+  "gold": {
+    "outcome": "invalid",
+    "required_issue_codes": [
+      "invalid_unsupported_construct"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

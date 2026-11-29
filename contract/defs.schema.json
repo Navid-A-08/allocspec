@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "defs.schema.json",
+  "title": "AllocSpec shared definitions",
+  "description": "v1.0.0 frozen. Shared types for universe, IR, results, and gold cases.",
+  "$defs": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0",
+      "description": "Pinned contract version. A breaking change requires a SPEC update and a version bump."
+    },
+    "asset_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$",
+      "minLength": 1,
+      "maxLength": 32,
+      "description": "Uppercase identifier. The reserved cash asset is CASH."
+    },
+    "group_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "minLength": 1,
+      "maxLength": 32
+    },
+    "universe_id": {
+      "type": "string",
+      "pattern": "^[A-Z0-9][A-Z0-9_-]*$",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "spec_id": {
+      "type": "string",
+      "pattern": "^(pub|hid)-[a-z0-9_-]+$",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "split": {
+      "type": "string",
+      "enum": ["public", "hidden"]
+    },
+    "outcome": {
+      "type": "string",
+      "enum": ["ok", "ambiguous", "invalid", "infeasible"]
+    },
+    "unit_interval": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "weight": {
+      "$ref": "#/$defs/unit_interval"
+    },
+    "issue_code": {
+      "type": "string",
+      "enum": [
+        "ambiguous_bare_number",
+        "ambiguous_missing_limit",
+        "ambiguous_turnover_measure",
+        "ambiguous_scope",
+        "ambiguous_conflicting_reading",
+        "ambiguous_other",
+        "invalid_unsupported_construct",
+        "invalid_unknown_asset",
+        "invalid_unknown_group",
+        "invalid_malformed",
+        "invalid_out_of_subset",
+        "invalid_bad_limit",
+        "infeasible_conflicting_constraints"
+      ]
+    },
+    "constraint_type": {
+      "type": "string",
+      "enum": [
+        "cash_floor",
+        "single_name_cap",
+        "box_bound",
+        "group_cap",
+        "exclusion",
+        "exclusion_group",
+        "one_way_turnover"
+      ]
+    },
+    "issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code"],
+      "properties": {
+        "code": { "$ref": "#/$defs/issue_code" },
+        "message": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "span": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["start", "end"],
+          "properties": {
+            "start": { "type": "integer", "minimum": 0 },
+            "end": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    }
+  }
+}

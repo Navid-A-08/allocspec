@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-amb-around-cash",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Around 10 percent cash.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A hedged cash instruction is not a precise floor.",
+  "gold": {
+    "outcome": "ambiguous",
+    "required_issue_codes": [
+      "ambiguous_missing_limit"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

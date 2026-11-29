@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inf-two-floors-arbor",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Hold MAPLE at least 50 percent. Hold ALDER at least 50 percent. Cap Arbor at 80 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Two Arbor name floors of 0.50 cannot satisfy an 0.80 Arbor cap.",
+  "gold": {
+    "outcome": "infeasible",
+    "required_issue_codes": [
+      "infeasible_conflicting_constraints"
+    ],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "box_bound",
+          "asset_id": "ALDER",
+          "lower": 0.5
+        },
+        {
+          "type": "box_bound",
+          "asset_id": "MAPLE",
+          "lower": 0.5
+        },
+        {
+          "type": "group_cap",
+          "group_id": "arbor",
+          "upper": 0.8
+        }
+      ]
+    },
+    "solution": null
+  }
+}

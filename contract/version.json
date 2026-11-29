@@ -1,0 +1,12 @@
+{
+  "contract_version": "1.0.0",
+  "schema_version": "1.0.0",
+  "status": "frozen-v1",
+  "date_gregorian": "2026-11-29",
+  "date_shamsi": "1405-09-08",
+  "timezone": "Asia/Tehran",
+  "source_of_truth": "contract/",
+  "v1_llm_path": false,
+  "not_investment_advice": true,
+  "no_real_firm_affiliation": true
+}

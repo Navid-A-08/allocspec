@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ir.schema.json",
+  "title": "AllocSpec canonical constraint IR",
+  "description": "v1.0.0 frozen. Policy-derived constraints only. Long-only and fully-invested are implicit and must not appear.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "universe_id", "constraints"],
+  "properties": {
+    "schema_version": { "$ref": "defs.schema.json#/$defs/schema_version" },
+    "universe_id": { "$ref": "defs.schema.json#/$defs/universe_id" },
+    "constraints": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/constraint" }
+    }
+  },
+  "$defs": {
+    "constraint": {
+      "oneOf": [
+        { "$ref": "#/$defs/cash_floor" },
+        { "$ref": "#/$defs/single_name_cap" },
+        { "$ref": "#/$defs/box_bound" },
+        { "$ref": "#/$defs/group_cap" },
+        { "$ref": "#/$defs/exclusion" },
+        { "$ref": "#/$defs/exclusion_group" },
+        { "$ref": "#/$defs/one_way_turnover" }
+      ]
+    },
+    "cash_floor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "lower"],
+      "properties": {
+        "type": { "const": "cash_floor" },
+        "lower": { "$ref": "defs.schema.json#/$defs/unit_interval" }
+      }
+    },
+    "single_name_cap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "upper", "except_asset_ids"],
+      "properties": {
+        "type": { "const": "single_name_cap" },
+        "upper": { "$ref": "defs.schema.json#/$defs/unit_interval" },
+        "except_asset_ids": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "defs.schema.json#/$defs/asset_id" }
+        }
+      }
+    },
+    "box_bound": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "asset_id"],
+      "properties": {
+        "type": { "const": "box_bound" },
+        "asset_id": { "$ref": "defs.schema.json#/$defs/asset_id" },
+        "lower": { "$ref": "defs.schema.json#/$defs/unit_interval" },
+        "upper": { "$ref": "defs.schema.json#/$defs/unit_interval" }
+      },
+      "anyOf": [
+        { "required": ["lower"] },
+        { "required": ["upper"] }
+      ]
+    },
+    "group_cap": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "group_id", "upper"],
+      "properties": {
+        "type": { "const": "group_cap" },
+        "group_id": { "$ref": "defs.schema.json#/$defs/group_id" },
+        "upper": { "$ref": "defs.schema.json#/$defs/unit_interval" }
+      }
+    },
+    "exclusion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "asset_id"],
+      "properties": {
+        "type": { "const": "exclusion" },
+        "asset_id": { "$ref": "defs.schema.json#/$defs/asset_id" }
+      }
+    },
+    "exclusion_group": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "group_id"],
+      "properties": {
+        "type": { "const": "exclusion_group" },
+        "group_id": { "$ref": "defs.schema.json#/$defs/group_id" }
+      }
+    },
+    "one_way_turnover": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "upper"],
+      "properties": {
+        "type": { "const": "one_way_turnover" },
+        "upper": { "$ref": "defs.schema.json#/$defs/unit_interval" }
+      }
+    }
+  }
+}

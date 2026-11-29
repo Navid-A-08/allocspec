@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-ok-name-cap-exclude-loom",
+  "split": "public",
+  "language": "en",
+  "spec_text": "No more than 10 percent in any single name except CASH. Exclude Loom.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Single-name cap with a group exclusion.",
+  "gold": {
+    "outcome": "ok",
+    "required_issue_codes": [],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "single_name_cap",
+          "upper": 0.1,
+          "except_asset_ids": [
+            "CASH"
+          ]
+        },
+        {
+          "type": "exclusion_group",
+          "group_id": "loom"
+        }
+      ]
+    },
+    "solution": {
+      "weights": {
+        "ALDER": 0.1,
+        "CEDAR": 0.1,
+        "HAZEL": 0.1,
+        "MAPLE": 0.1,
+        "ROWAN": 0.0,
+        "WILLOW": 0.0,
+        "BRAMBLE": 0.1,
+        "GORSE": 0.0,
+        "NETTLE": 0.0,
+        "SEDGE": 0.1,
+        "THISTLE": 0.1,
+        "VETCH": 0.0,
+        "DOCK": 0.1,
+        "KELP": 0.0,
+        "LICHEN": 0.0,
+        "PEBBLE": 0.1,
+        "FLINT": 0.1,
+        "EMBER": 0.0,
+        "IRONWOOD": 0.0,
+        "JUNIPER": 0.0,
+        "OCHRE": 0.0,
+        "QUILL": 0.0,
+        "UMBER": 0.0,
+        "YARROW": 0.0,
+        "CASH": 0.0
+      },
+      "objective_value": 0.0757,
+      "binding_constraints": [
+        {
+          "type": "single_name_cap",
+          "asset_id": "ALDER",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "CEDAR",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "HAZEL",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "MAPLE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "BRAMBLE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "SEDGE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "THISTLE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "DOCK",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "PEBBLE",
+          "slack": 0.0
+        },
+        {
+          "type": "single_name_cap",
+          "asset_id": "FLINT",
+          "slack": 0.0
+        },
+        {
+          "type": "exclusion_group",
+          "group_id": "loom",
+          "slack": 0.0
+        }
+      ]
+    }
+  }
+}

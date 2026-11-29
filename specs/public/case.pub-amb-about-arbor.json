@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-amb-about-arbor",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Cap Arbor at about 30 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A hedged quantity is not a precise limit.",
+  "gold": {
+    "outcome": "ambiguous",
+    "required_issue_codes": [
+      "ambiguous_missing_limit"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

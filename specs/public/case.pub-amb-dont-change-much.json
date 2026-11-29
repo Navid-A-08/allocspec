@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-amb-dont-change-much",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Don't change the book much.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Turnover is restricted without a numeric cap.",
+  "gold": {
+    "outcome": "ambiguous",
+    "required_issue_codes": [
+      "ambiguous_missing_limit"
+    ],
+    "ir": null,
+    "solution": null
+  }
+}

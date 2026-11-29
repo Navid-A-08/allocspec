@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-inf-cash-and-maple",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Cash floor 60 percent. Hold MAPLE at least 50 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "A 0.60 cash floor and a 0.50 MAPLE floor exceed the budget.",
+  "gold": {
+    "outcome": "infeasible",
+    "required_issue_codes": [
+      "infeasible_conflicting_constraints"
+    ],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "cash_floor",
+          "lower": 0.6
+        },
+        {
+          "type": "box_bound",
+          "asset_id": "MAPLE",
+          "lower": 0.5
+        }
+      ]
+    },
+    "solution": null
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "schema_version": "1.0.0",
+  "universe_id": "UNIV-ALLOC-V1",
+  "name": "AllocSpec v1 fixture book",
+  "description": "Fictional assets and in-repo numbers only. Not market data. Not affiliated with any real firm.",
+  "groups": [
+    {
+      "group_id": "arbor",
+      "display_name": "Arbor"
+    },
+    {
+      "group_id": "heath",
+      "display_name": "Heath"
+    },
+    {
+      "group_id": "dune",
+      "display_name": "Dune"
+    },
+    {
+      "group_id": "loom",
+      "display_name": "Loom"
+    },
+    {
+      "group_id": "cash",
+      "display_name": "Cash"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "ALDER",
+      "display_name": "Alder",
+      "group_id": "arbor",
+      "expected_return": 0.081,
+      "current_weight": 0.05
+    },
+    {
+      "asset_id": "CEDAR",
+      "display_name": "Cedar",
+      "group_id": "arbor",
+      "expected_return": 0.074,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "HAZEL",
+      "display_name": "Hazel",
+      "group_id": "arbor",
+      "expected_return": 0.066,
+      "current_weight": 0.03
+    },
+    {
+      "asset_id": "MAPLE",
+      "display_name": "Maple",
+      "group_id": "arbor",
+      "expected_return": 0.092,
+      "current_weight": 0.06
+    },
+    {
+      "asset_id": "ROWAN",
+      "display_name": "Rowan",
+      "group_id": "arbor",
+      "expected_return": 0.058,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "WILLOW",
+      "display_name": "Willow",
+      "group_id": "arbor",
+      "expected_return": 0.049,
+      "current_weight": 0.0
+    },
+    {
+      "asset_id": "BRAMBLE",
+      "display_name": "Bramble",
+      "group_id": "heath",
+      "expected_return": 0.077,
+      "current_weight": 0.05
+    },
+    {
+      "asset_id": "GORSE",
+      "display_name": "Gorse",
+      "group_id": "heath",
+      "expected_return": 0.053,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "NETTLE",
+      "display_name": "Nettle",
+      "group_id": "heath",
+      "expected_return": 0.044,
+      "current_weight": 0.03
+    },
+    {
+      "asset_id": "SEDGE",
+      "display_name": "Sedge",
+      "group_id": "heath",
+      "expected_return": 0.085,
+      "current_weight": 0.05
+    },
+    {
+      "asset_id": "THISTLE",
+      "display_name": "Thistle",
+      "group_id": "heath",
+      "expected_return": 0.061,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "VETCH",
+      "display_name": "Vetch",
+      "group_id": "heath",
+      "expected_return": 0.038,
+      "current_weight": 0.03
+    },
+    {
+      "asset_id": "DOCK",
+      "display_name": "Dock",
+      "group_id": "dune",
+      "expected_return": 0.07,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "KELP",
+      "display_name": "Kelp",
+      "group_id": "dune",
+      "expected_return": 0.042,
+      "current_weight": 0.03
+    },
+    {
+      "asset_id": "LICHEN",
+      "display_name": "Lichen",
+      "group_id": "dune",
+      "expected_return": 0.055,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "PEBBLE",
+      "display_name": "Pebble",
+      "group_id": "dune",
+      "expected_return": 0.088,
+      "current_weight": 0.05
+    },
+    {
+      "asset_id": "FLINT",
+      "display_name": "Flint",
+      "group_id": "dune",
+      "expected_return": 0.063,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "EMBER",
+      "display_name": "Ember",
+      "group_id": "dune",
+      "expected_return": 0.047,
+      "current_weight": 0.02
+    },
+    {
+      "asset_id": "IRONWOOD",
+      "display_name": "Ironwood",
+      "group_id": "loom",
+      "expected_return": 0.079,
+      "current_weight": 0.05
+    },
+    {
+      "asset_id": "JUNIPER",
+      "display_name": "Juniper",
+      "group_id": "loom",
+      "expected_return": 0.051,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "OCHRE",
+      "display_name": "Ochre",
+      "group_id": "loom",
+      "expected_return": 0.096,
+      "current_weight": 0.06
+    },
+    {
+      "asset_id": "QUILL",
+      "display_name": "Quill",
+      "group_id": "loom",
+      "expected_return": 0.04,
+      "current_weight": 0.03
+    },
+    {
+      "asset_id": "UMBER",
+      "display_name": "Umber",
+      "group_id": "loom",
+      "expected_return": 0.068,
+      "current_weight": 0.04
+    },
+    {
+      "asset_id": "YARROW",
+      "display_name": "Yarrow",
+      "group_id": "loom",
+      "expected_return": 0.057,
+      "current_weight": 0.02
+    },
+    {
+      "asset_id": "CASH",
+      "display_name": "Cash",
+      "group_id": "cash",
+      "expected_return": 0.0,
+      "current_weight": 0.08
+    }
+  ]
+}

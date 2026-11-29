@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "pub-ok-turnover-and-cash",
+  "split": "public",
+  "language": "en",
+  "spec_text": "Cash floor 8 percent. One-way turnover at most 10 percent.",
+  "universe_id": "UNIV-ALLOC-V1",
+  "hand_written_gold": true,
+  "author": "Navid Abdollahzadeh",
+  "notes": "Cash floor plus a turnover cap versus the current book.",
+  "gold": {
+    "outcome": "ok",
+    "required_issue_codes": [],
+    "ir": {
+      "schema_version": "1.0.0",
+      "universe_id": "UNIV-ALLOC-V1",
+      "constraints": [
+        {
+          "type": "cash_floor",
+          "lower": 0.08
+        },
+        {
+          "type": "one_way_turnover",
+          "upper": 0.1
+        }
+      ]
+    },
+    "solution": {
+      "weights": {
+        "ALDER": 0.05,
+        "CEDAR": 0.04,
+        "HAZEL": 0.03,
+        "MAPLE": 0.06,
+        "ROWAN": 0.04,
+        "WILLOW": 0.0,
+        "BRAMBLE": 0.05,
+        "GORSE": 0.04,
+        "NETTLE": 0.01999999999999992,
+        "SEDGE": 0.05,
+        "THISTLE": 0.04,
+        "VETCH": 0.0,
+        "DOCK": 0.04,
+        "KELP": 0.0,
+        "LICHEN": 0.04,
+        "PEBBLE": 0.05,
+        "FLINT": 0.04,
+        "EMBER": 0.02,
+        "IRONWOOD": 0.05,
+        "JUNIPER": 0.04,
+        "OCHRE": 0.15999999999999992,
+        "QUILL": 0.0,
+        "UMBER": 0.04,
+        "YARROW": 0.02,
+        "CASH": 0.08
+      },
+      "objective_value": 0.06844,
+      "binding_constraints": [
+        {
+          "type": "cash_floor",
+          "slack": 0.0
+        },
+        {
+          "type": "one_way_turnover",
+          "slack": 0.0
+        }
+      ]
+    }
+  }
+}
